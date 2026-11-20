@@ -155,5 +155,19 @@ window.WORKS = [
     "year": "2026",
     "technique": "Керамика, акрил. гравюра",
     "size": "20 х 30 см"
+  },
+  {
+    "src": "images/23.jpg",
+    "title": "Не плачь / Don't cry",
+    "year": "2026",
+    "technique": "акрил, керамика, гравюра",
+    "size": "60 х 40 см"
+  },
+  {
+    "src": "images/24.jpg",
+    "title": "La Dolce Vita",
+    "year": "2026",
+    "technique": "акрил, керамика, гравюра",
+    "size": "60 х 40 см"
   }
 ];
