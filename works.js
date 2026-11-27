@@ -169,5 +169,26 @@ window.WORKS = [
     "year": "2026",
     "technique": "акрил, керамика, гравюра",
     "size": "60 х 40 см"
+  },
+  {
+    "src": "images/25.jpg",
+    "title": "Шторм / Storm",
+    "year": "2026",
+    "technique": "Акрил, керамика, гравюра",
+    "size": "30 х 20 см"
+  },
+  {
+    "src": "images/26.jpg",
+    "title": "Утро на лугу / Morning in the meadow",
+    "year": "2026",
+    "technique": "Акрил, керамика, гравюра",
+    "size": "40 х 60 см"
+  },
+  {
+    "src": "images/27.jpg",
+    "title": "Час пик / Rush hour",
+    "year": "2026",
+    "technique": "Акрил, керамика, гравюра",
+    "size": "60 х 40 см"
   }
 ];
